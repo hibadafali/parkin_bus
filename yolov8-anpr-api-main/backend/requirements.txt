@@ -1,0 +1,15 @@
+Flask
+Flask-SQLAlchemy
+Flask-Migrate
+Flask-Cors
+python-dotenv
+PyJWT
+werkzeug
+gunicorn
+torch
+opencv-python
+easyocr
+ultralytics
+hydra-core
+PyMySQL
+cryptography
